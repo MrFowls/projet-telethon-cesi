@@ -1,282 +1,240 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ensemble pour le Téléthon - CESI Arras</title>
-    <meta name="description" content="Découvrez le Téléthon, les maladies rares et le projet citoyen mené au CESI Arras.">
-    
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f9fc;
-            color: #233047;
-            line-height: 1.6;
-        }
-
-        header {
-            background: #123b70;
-            color: white;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        header h2 {
-            font-size: 21px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-            font-weight: bold;
-        }
-
-        .hero {
-            background: linear-gradient(120deg, #123b70, #2679b9);
-            color: white;
-            text-align: center;
-            padding: 85px 20px;
-        }
-
-        .hero .tag {
-            display: inline-block;
-            background: #ffd447;
-            color: #123b70;
-            padding: 7px 16px;
-            border-radius: 30px;
-            font-weight: bold;
-            margin-bottom: 20px;
-        }
-
-        .hero h1 {
-            font-size: clamp(32px, 5vw, 55px);
-            margin-bottom: 20px;
-        }
-
-        .hero p {
-            max-width: 700px;
-            margin: auto;
-            font-size: 18px;
-        }
-
-        .section {
-            padding: 65px 8%;
-            max-width: 1200px;
-            margin: auto;
-        }
-
-        .section h2 {
-            color: #123b70;
-            font-size: 30px;
-            margin-bottom: 18px;
-        }
-
-        .section-intro {
-            max-width: 750px;
-            margin-bottom: 30px;
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 22px;
-        }
-
-        .card {
-            background: white;
-            padding: 25px;
-            border-radius: 14px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-            border-top: 5px solid #ffd447;
-        }
-
-        .card h3 {
-            color: #1765a5;
-            margin-bottom: 12px;
-        }
-
-        .highlight {
-            background: #fff1bd;
-            padding: 45px 8%;
-            text-align: center;
-        }
-
-        .highlight h2 {
-            color: #123b70;
-            margin-bottom: 15px;
-        }
-
-        .button {
-            display: inline-block;
-            background: #123b70;
-            color: white;
-            text-decoration: none;
-            padding: 13px 22px;
-            border-radius: 8px;
-            margin-top: 20px;
-            font-weight: bold;
-        }
-
-        footer {
-            background: #123b70;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        a:focus-visible {
-            outline: 3px solid #ffd447;
-            outline-offset: 3px;
-        }
-
-        @media (max-width: 650px) {
-            header {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
-
-            .hero {
-                padding: 60px 20px;
-            }
-
-            .section {
-                padding: 45px 6%;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projet citoyen CESI Arras : découvrir le Téléthon, comprendre les maladies rares et participer au challenge Photo Renversante.">
+  <meta name="theme-color" content="#123b70">
+  <title>Ensemble pour le Téléthon | CESI Arras</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-    <header>
-        <h2>ENSEMBLE POUR LE TÉLÉTHON</h2>
-        <nav>
-            <a href="#accueil">Accueil</a>
-            <a href="#telethon">Le Téléthon</a>
-            <a href="#maladies">Maladies rares</a>
-            <a href="#projet">Notre projet</a>
-        </nav>
-    </header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Accueil - Ensemble pour le Téléthon">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span>ENSEMBLE <strong>POUR LE TÉLÉTHON</strong><small>Projet citoyen · CESI Arras</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <a href="#telethon">Le Téléthon</a>
+        <a href="#maladies">Maladies rares</a>
+        <a href="#recherche">La recherche</a>
+        <a href="#challenge">Le challenge</a>
+        <a class="nav-cta" href="#ressources">En savoir plus</a>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <section class="hero" id="accueil">
-            <span class="tag">PROJET CITOYEN · CESI ARRAS</span>
-            <h1>Ensemble, faisons connaître le Téléthon</h1>
-            <p>
-                Comprendre les maladies rares, découvrir les avancées de la recherche
-                et participer à une mobilisation collective.
-            </p>
-        </section>
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="hero-shape shape-one"></div>
+      <div class="hero-shape shape-two"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> PROJET CITOYEN · CESI ARRAS</p>
+        <h1>Ensemble, faisons<br><span>connaître le Téléthon.</span></h1>
+        <p class="hero-lead">Comprendre les maladies rares, découvrir les avancées de la recherche et faire connaître une mobilisation qui fait avancer la science.</p>
+        <div class="hero-actions">
+          <a class="button button-yellow" href="#telethon">Découvrir le Téléthon <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#challenge">Voir le challenge photo</a>
+        </div>
+        <div class="hero-note">
+          <span class="note-icon" aria-hidden="true">✦</span>
+          <span>Informer · Sensibiliser · Faire découvrir</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="science-symbol">✳</div>
+        <div class="art-card art-card-top"><span class="art-card-icon">⌬</span><span>La recherche</span></div>
+        <div class="art-card art-card-bottom"><span class="art-card-icon">♡</span><span>Les personnes</span></div>
+        <div class="art-center">ENSEMBLE<br><b>ON AVANCE</b></div>
+      </div>
+    </section>
 
-        <section class="section" id="telethon">
-            <h2>Le Téléthon, c'est quoi ?</h2>
-            <p class="section-intro">
-                Le Téléthon est un événement solidaire organisé chaque année
-                par l'AFM-Téléthon. Il contribue à faire avancer la recherche
-                sur les maladies rares, à développer des traitements et à
-                accompagner les personnes concernées et leurs familles.
-            </p>
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <div><span class="strip-number">01</span><p>Comprendre<br><strong>le Téléthon</strong></p></div>
+        <div><span class="strip-number">02</span><p>Découvrir<br><strong>les maladies rares</strong></p></div>
+        <div><span class="strip-number">03</span><p>Faire connaître<br><strong>la mobilisation</strong></p></div>
+      </div>
+    </section>
 
-            <div class="cards">
-                <article class="card">
-                    <h3>La recherche</h3>
-                    <p>
-                        Mieux comprendre les maladies rares et leurs mécanismes
-                        pour ouvrir de nouvelles pistes scientifiques.
-                    </p>
-                </article>
+    <section class="section" id="telethon">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-blue">01 · DÉCOUVRIR</p>
+          <h2>Le Téléthon,<br><span>c'est quoi ?</span></h2>
+          <p class="section-lead">Le Téléthon est une grande mobilisation populaire organisée au profit de l'AFM-Téléthon. Elle contribue à faire avancer la recherche sur les maladies rares et à améliorer la vie des personnes concernées.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-yellow">
+            <div class="feature-icon" aria-hidden="true">⌕</div>
+            <h3>Faire avancer la recherche</h3>
+            <p>Soutenir les travaux scientifiques pour mieux comprendre les maladies rares et ouvrir de nouvelles pistes thérapeutiques.</p>
+          </article>
+          <article class="feature-card feature-blue">
+            <div class="feature-icon" aria-hidden="true">✧</div>
+            <h3>Développer des traitements</h3>
+            <p>Contribuer au développement de nouvelles thérapies et à l'évaluation de solutions pour les maladies concernées.</p>
+          </article>
+          <article class="feature-card feature-lilac">
+            <div class="feature-icon" aria-hidden="true">♡</div>
+            <h3>Accompagner les familles</h3>
+            <p>Informer, orienter et accompagner les personnes malades et leurs proches dans leur parcours.</p>
+          </article>
+        </div>
+        <div class="info-banner">
+          <div class="info-banner-mark" aria-hidden="true">!</div>
+          <p><strong>À retenir :</strong> le Téléthon ne se résume pas à un événement télévisé. Il met en lumière les maladies rares, la recherche scientifique et les personnes qui vivent avec ces maladies.</p>
+        </div>
+      </div>
+    </section>
 
-                <article class="card">
-                    <h3>Les traitements</h3>
-                    <p>
-                        Faire progresser le développement de nouvelles thérapies
-                        adaptées aux maladies rares.
-                    </p>
-                </article>
+    <section class="section section-soft" id="maladies">
+      <div class="container split-layout">
+        <div class="split-copy">
+          <p class="eyebrow eyebrow-blue">02 · SENSIBILISER</p>
+          <h2>Les maladies rares :<br><span>pas si rares collectivement.</span></h2>
+          <p class="section-lead">Une maladie est dite rare lorsqu'elle touche un nombre limité de personnes. Mais il existe plusieurs milliers de maladies rares différentes : mises ensemble, elles concernent de nombreuses familles.</p>
+          <ul class="check-list">
+            <li><span>✓</span><div><strong>Un diagnostic parfois complexe</strong><br>Identifier une maladie rare peut demander du temps et l'intervention de plusieurs spécialistes.</div></li>
+            <li><span>✓</span><div><strong>Des réalités très différentes</strong><br>Les symptômes et les conséquences varient d'une maladie à l'autre.</div></li>
+            <li><span>✓</span><div><strong>Un quotidien parfois bouleversé</strong><br>La maladie peut avoir des effets sur la scolarité, le travail, les loisirs ou l'autonomie.</div></li>
+          </ul>
+        </div>
+        <div class="people-illustration" aria-label="Illustration décorative symbolisant les personnes et les familles">
+          <div class="blob"></div>
+          <div class="person person-one"><span class="head"></span><span class="body"></span></div>
+          <div class="person person-two"><span class="head"></span><span class="body"></span></div>
+          <div class="person person-three"><span class="head"></span><span class="body"></span></div>
+          <div class="heart-bubble">♡</div>
+          <div class="spark spark-one">✦</div><div class="spark spark-two">✳</div>
+          <p>Chaque parcours<br><strong>est unique.</strong></p>
+        </div>
+      </div>
+    </section>
 
-                <article class="card">
-                    <h3>L'accompagnement</h3>
-                    <p>
-                        Soutenir les personnes malades et leurs proches
-                        dans leur quotidien.
-                    </p>
-                </article>
-            </div>
-        </section>
+    <section class="section" id="quotidien">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow eyebrow-blue">03 · COMPRENDRE</p>
+          <h2>Vivre avec une maladie rare</h2>
+          <p class="section-lead">Derrière chaque maladie, il y a une personne, une famille et une histoire. Certaines difficultés sont visibles, d'autres beaucoup moins.</p>
+        </div>
+        <div class="daily-grid">
+          <article><span class="daily-icon">⌂</span><h3>Le quotidien</h3><p>Adapter certaines activités, organiser les soins et préserver autant que possible ses habitudes.</p></article>
+          <article><span class="daily-icon">▤</span><h3>L'école et le travail</h3><p>Des aménagements ou un accompagnement peuvent être nécessaires selon les situations.</p></article>
+          <article><span class="daily-icon">♡</span><h3>Les proches</h3><p>La maladie peut aussi avoir des conséquences sur la vie familiale et l'entourage.</p></article>
+          <article><span class="daily-icon">✧</span><h3>Être accompagné</h3><p>L'information, l'écoute et l'accompagnement peuvent aider les personnes et leurs familles.</p></article>
+        </div>
+        <p class="quote-line">« Mieux comprendre les maladies rares, c'est aussi mieux comprendre les personnes qui vivent avec. »</p>
+      </div>
+    </section>
 
-        <section class="section" id="maladies">
-            <h2>Les maladies rares : un enjeu important</h2>
-            <p class="section-intro">
-                Une maladie est considérée comme rare lorsqu'elle touche
-                un nombre limité de personnes. Pourtant, mises bout à bout,
-                les maladies rares concernent de nombreuses personnes.
-            </p>
+    <section class="section research-section" id="recherche">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-yellow">04 · EXPLORER</p>
+          <h2>De la recherche<br><span>au traitement.</span></h2>
+          <p class="section-lead">La recherche scientifique est un parcours collectif et progressif. Les étapes peuvent varier selon les maladies et les pistes étudiées.</p>
+        </div>
+        <div class="research-steps">
+          <article class="research-step"><span class="step-number">01</span><div class="step-symbol">⌕</div><h3>Comprendre</h3><p>Étudier la maladie et ses mécanismes.</p></article>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <article class="research-step"><span class="step-number">02</span><div class="step-symbol">⌬</div><h3>Explorer</h3><p>Identifier des pistes et des approches scientifiques.</p></article>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <article class="research-step"><span class="step-number">03</span><div class="step-symbol">⚗</div><h3>Évaluer</h3><p>Étudier les solutions potentielles et leur sécurité.</p></article>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <article class="research-step"><span class="step-number">04</span><div class="step-symbol">✧</div><h3>Faire progresser</h3><p>Améliorer les connaissances et la prise en charge.</p></article>
+        </div>
+        <p class="research-footnote">La recherche prend du temps : une piste scientifique ne devient pas automatiquement un traitement.</p>
+      </div>
+    </section>
 
-            <div class="cards">
-                <article class="card">
-                    <h3>Un diagnostic parfois long</h3>
-                    <p>
-                        Identifier une maladie rare peut demander du temps
-                        et mobiliser plusieurs spécialistes.
-                    </p>
-                </article>
+    <section class="section challenge-section" id="challenge">
+      <div class="container challenge-layout">
+        <div class="challenge-copy">
+          <p class="eyebrow eyebrow-blue">05 · PARTICIPER</p>
+          <p class="challenge-kicker">CHALLENGE AMBASSADEUR</p>
+          <h2>La Photo<br><span>Renversante !</span></h2>
+          <p class="section-lead">Un défi créatif pour faire connaître le Téléthon sur les réseaux sociaux. Seul(e) ou entre amis, laisse parler ton imagination !</p>
+          <ol class="challenge-list">
+            <li><span>1</span><div><strong>Réalise une photo originale</strong><p>Joue avec les positions, les perspectives et les mises en scène.</p></div></li>
+            <li><span>2</span><div><strong>Ajoute l'habillage du Téléthon</strong><p>Utilise l'outil officiel pour habiller ta photo aux couleurs de l'événement.</p></div></li>
+            <li><span>3</span><div><strong>Partage ta photo</strong><p>Utilise #Telethon #PhotoRenversante #CESIArras et identifie @cesi_officiel.</p></div></li>
+          </ol>
+          <a class="button button-blue" href="https://www.afm-telethon.fr/fr/evenement-telethon/actualites/renversez-vos-reseaux-sociaux-pour-le-40e-telethon" target="_blank" rel="noopener noreferrer">Accéder au challenge officiel <span aria-hidden="true">↗</span></a>
+          <p class="small-note">Pense à respecter les règles de confidentialité et à demander l'accord des personnes photographiées avant de publier une photo.</p>
+        </div>
+        <div class="challenge-visual">
+          <div class="photo-frame">
+            <div class="photo-sun"></div>
+            <div class="photo-hill hill-a"></div>
+            <div class="photo-hill hill-b"></div>
+            <div class="photo-caption">À VOUS DE JOUER !</div>
+            <div class="rotate-sticker">PHOTO<br>RENVER-<br>SANTE</div>
+          </div>
+          <div class="hashtag-card">#PhotoRenversante</div>
+        </div>
+      </div>
+    </section>
 
-                <article class="card">
-                    <h3>Un quotidien particulier</h3>
-                    <p>
-                        Certaines maladies peuvent avoir des conséquences
-                        sur l'école, le travail, les loisirs ou l'autonomie.
-                    </p>
-                </article>
+    <section class="quiz-section">
+      <div class="container quiz-layout">
+        <div>
+          <p class="eyebrow eyebrow-yellow">À VOUS DE JOUER</p>
+          <h2>Le mini-quiz<br><span>Vrai ou faux ?</span></h2>
+          <p>Teste tes connaissances sur les maladies rares avec trois petites questions.</p>
+        </div>
+        <div class="quiz-card" id="quiz">
+          <div class="quiz-progress"><span id="quizProgress">Question 1 sur 3</span><span id="quizScore"></span></div>
+          <h3 id="quizQuestion">Toutes les maladies rares sont génétiques.</h3>
+          <div class="quiz-actions">
+            <button class="quiz-answer" data-answer="true">Vrai</button>
+            <button class="quiz-answer" data-answer="false">Faux</button>
+          </div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Choisis une réponse pour découvrir l'explication.</p>
+          <button class="quiz-next" id="quizNext" hidden>Question suivante →</button>
+        </div>
+      </div>
+    </section>
 
-                <article class="card">
-                    <h3>Des besoins spécifiques</h3>
-                    <p>
-                        Les patients et leurs familles peuvent avoir besoin
-                        d'un accompagnement adapté.
-                    </p>
-                </article>
-            </div>
-        </section>
+    <section class="section resources-section" id="ressources">
+      <div class="container">
+        <div class="section-heading centered">
+          <p class="eyebrow eyebrow-blue">POUR ALLER PLUS LOIN</p>
+          <h2>Des ressources fiables</h2>
+          <p class="section-lead">Pour approfondir les sujets présentés sur ce site, consulte directement les organismes et ressources de référence.</p>
+        </div>
+        <div class="resource-grid">
+          <a class="resource-card" href="https://www.afm-telethon.fr/" target="_blank" rel="noopener noreferrer"><span>AFM-Téléthon ↗</span><p>Découvrir l'association, ses actions et ses actualités.</p></a>
+          <a class="resource-card" href="https://www.alliance-maladies-rares.org/" target="_blank" rel="noopener noreferrer"><span>Alliance Maladies Rares ↗</span><p>S'informer sur les maladies rares et les associations de patients.</p></a>
+          <a class="resource-card" href="https://www.orpha.net/" target="_blank" rel="noopener noreferrer"><span>Orphanet ↗</span><p>Consulter une ressource d'information sur les maladies rares.</p></a>
+        </div>
+      </div>
+    </section>
 
-        <section class="highlight" id="projet">
-            <h2>Notre projet citoyen au CESI Arras</h2>
-            <p>
-                À travers ce projet, nous souhaitons sensibiliser les étudiants,
-                les enseignants et les visiteurs au Téléthon et aux maladies rares.
-                L'objectif est de mieux faire connaître cette mobilisation
-                et de donner à chacun l'occasion de s'informer.
-            </p>
-            <a class="button"
-               href="https://www.afm-telethon.fr/"
-               target="_blank"
-               rel="noopener noreferrer">
-                Découvrir le site officiel
-            </a>
-        </section>
-    </main>
+    <section class="closing-banner">
+      <div class="container closing-inner">
+        <div><p class="eyebrow eyebrow-yellow">PROJET CITOYEN · CESI ARRAS</p><h2>Faire connaître,<br>c'est déjà sensibiliser.</h2></div>
+        <a class="button button-yellow" href="https://www.afm-telethon.fr/" target="_blank" rel="noopener noreferrer">Découvrir l'AFM-Téléthon ↗</a>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-        <p>Projet citoyen · CESI Arras · Téléthon 2026</p>
-        <p>Informations complémentaires : site officiel de l'AFM-Téléthon</p>
-    </footer>
-
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>ENSEMBLE POUR LE TÉLÉTHON</strong><p>Projet citoyen · CESI Arras · 2026</p></div>
+      <p class="footer-disclaimer">Site de sensibilisation réalisé dans le cadre d'un projet étudiant. Il ne constitue pas un site officiel de l'AFM-Téléthon. Pour les informations de référence, consultez les liens officiels.</p>
+      <a href="#accueil" class="back-top">Retour en haut ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
