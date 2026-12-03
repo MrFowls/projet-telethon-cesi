@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ensemble pour le Téléthon - CESI Arras</title>
+    <meta name="description" content="Découvrez le Téléthon, les maladies rares et le projet citoyen mené au CESI Arras.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f9fc;
+            color: #233047;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #123b70;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            font-size: 21px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #123b70, #2679b9);
+            color: white;
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        .hero .tag {
+            display: inline-block;
+            background: #ffd447;
+            color: #123b70;
+            padding: 7px 16px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 55px);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .section {
+            padding: 65px 8%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section h2 {
+            color: #123b70;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .section-intro {
+            max-width: 750px;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            border-top: 5px solid #ffd447;
+        }
+
+        .card h3 {
+            color: #1765a5;
+            margin-bottom: 12px;
+        }
+
+        .highlight {
+            background: #fff1bd;
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        .highlight h2 {
+            color: #123b70;
+            margin-bottom: 15px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #123b70;
+            color: white;
+            text-decoration: none;
+            padding: 13px 22px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #123b70;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #ffd447;
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+
+            .section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>ENSEMBLE POUR LE TÉLÉTHON</h2>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#telethon">Le Téléthon</a>
+            <a href="#maladies">Maladies rares</a>
+            <a href="#projet">Notre projet</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <span class="tag">PROJET CITOYEN · CESI ARRAS</span>
+            <h1>Ensemble, faisons connaître le Téléthon</h1>
+            <p>
+                Comprendre les maladies rares, découvrir les avancées de la recherche
+                et participer à une mobilisation collective.
+            </p>
+        </section>
+
+        <section class="section" id="telethon">
+            <h2>Le Téléthon, c'est quoi ?</h2>
+            <p class="section-intro">
+                Le Téléthon est un événement solidaire organisé chaque année
+                par l'AFM-Téléthon. Il contribue à faire avancer la recherche
+                sur les maladies rares, à développer des traitements et à
+                accompagner les personnes concernées et leurs familles.
+            </p>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>La recherche</h3>
+                    <p>
+                        Mieux comprendre les maladies rares et leurs mécanismes
+                        pour ouvrir de nouvelles pistes scientifiques.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Les traitements</h3>
+                    <p>
+                        Faire progresser le développement de nouvelles thérapies
+                        adaptées aux maladies rares.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>L'accompagnement</h3>
+                    <p>
+                        Soutenir les personnes malades et leurs proches
+                        dans leur quotidien.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="maladies">
+            <h2>Les maladies rares : un enjeu important</h2>
+            <p class="section-intro">
+                Une maladie est considérée comme rare lorsqu'elle touche
+                un nombre limité de personnes. Pourtant, mises bout à bout,
+                les maladies rares concernent de nombreuses personnes.
+            </p>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Un diagnostic parfois long</h3>
+                    <p>
+                        Identifier une maladie rare peut demander du temps
+                        et mobiliser plusieurs spécialistes.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Un quotidien particulier</h3>
+                    <p>
+                        Certaines maladies peuvent avoir des conséquences
+                        sur l'école, le travail, les loisirs ou l'autonomie.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Des besoins spécifiques</h3>
+                    <p>
+                        Les patients et leurs familles peuvent avoir besoin
+                        d'un accompagnement adapté.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="highlight" id="projet">
+            <h2>Notre projet citoyen au CESI Arras</h2>
+            <p>
+                À travers ce projet, nous souhaitons sensibiliser les étudiants,
+                les enseignants et les visiteurs au Téléthon et aux maladies rares.
+                L'objectif est de mieux faire connaître cette mobilisation
+                et de donner à chacun l'occasion de s'informer.
+            </p>
+            <a class="button"
+               href="https://www.afm-telethon.fr/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Découvrir le site officiel
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projet citoyen · CESI Arras · Téléthon 2026</p>
+        <p>Informations complémentaires : site officiel de l'AFM-Téléthon</p>
+    </footer>
+
+</body>
+</html>
