@@ -277,3 +277,13 @@ button { font: inherit; }
   .transparency-card { padding: 21px; }
   .footer-brand { align-items: flex-start; }
 }
+
+
+/* Correctif robuste : dimensions fixes des logos, même si une ancienne feuille CSS est en cache. */
+.site-header .brand { min-width: 0; }
+.site-header .brand-logo { display: block; width: 58px; height: 48px; max-width: 58px; max-height: 48px; object-fit: contain; flex: 0 0 58px; }
+.site-header .header-inner { min-width: 0; }
+.site-footer .footer-brand img { display: block; width: 64px; height: 58px; max-width: 64px; max-height: 58px; object-fit: contain; flex: 0 0 64px; }
+@media (max-width: 680px) {
+  .site-header .brand-logo { width: 48px; height: 42px; max-width: 48px; max-height: 42px; flex-basis: 48px; }
+}
