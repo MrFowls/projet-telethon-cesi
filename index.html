@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Projet citoyen CESI Arras : découvrir le Téléthon, comprendre les maladies rares et participer au challenge Photo Renversante.">
+  <meta name="description" content="Projet étudiant CESI Arras : découvrir le Téléthon, comprendre les maladies rares, consulter les affiches et les témoignages.">
   <meta name="theme-color" content="#123b70">
   <title>Ensemble pour le Téléthon | CESI Arras</title>
   <link rel="stylesheet" href="style.css">
@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#accueil" aria-label="Accueil - Ensemble pour le Téléthon">
-        <span class="brand-mark" aria-hidden="true">T</span>
+        <img class="brand-logo" src="assets/logo-projet-etudiant-cesi.png" alt="Logo Projet étudiant CESI">
         <span>ENSEMBLE <strong>POUR LE TÉLÉTHON</strong><small>Projet citoyen · CESI Arras</small></span>
       </a>
       <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Ouvrir le menu">
@@ -23,9 +23,11 @@
       </button>
       <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
         <a href="#telethon">Le Téléthon</a>
+        <a href="#affiches">Affiches</a>
         <a href="#maladies">Maladies rares</a>
         <a href="#recherche">La recherche</a>
         <a href="#challenge">Le challenge</a>
+        <a href="#videos">Vidéos</a>
         <a class="nav-cta" href="#ressources">En savoir plus</a>
       </nav>
     </div>
@@ -63,6 +65,30 @@
         <div><span class="strip-number">01</span><p>Comprendre<br><strong>le Téléthon</strong></p></div>
         <div><span class="strip-number">02</span><p>Découvrir<br><strong>les maladies rares</strong></p></div>
         <div><span class="strip-number">03</span><p>Faire connaître<br><strong>la mobilisation</strong></p></div>
+      </div>
+    </section>
+
+    <section class="section poster-section" id="affiches">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-blue">LES SUPPORTS DU PROJET</p>
+          <h2>Le Téléthon en<br><span>trois affiches.</span></h2>
+          <p class="section-lead">Retrouve les supports de sensibilisation réalisés pour le projet étudiant CESI. Clique sur une affiche pour l'ouvrir en grand.</p>
+        </div>
+        <div class="poster-grid">
+          <a class="poster-card" href="assets/affiche-telethon-cest-quoi.png" target="_blank" rel="noopener noreferrer">
+            <img src="assets/affiche-telethon-cest-quoi.png" alt="Affiche : Le Téléthon, c'est quoi ?" loading="lazy">
+            <span>01 · Comprendre le Téléthon <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="poster-card" href="assets/affiche-maladies-rares.png" target="_blank" rel="noopener noreferrer">
+            <img src="assets/affiche-maladies-rares.png" alt="Affiche : Les maladies rares, pas si rares !" loading="lazy">
+            <span>02 · Sensibiliser aux maladies rares <b aria-hidden="true">↗</b></span>
+          </a>
+          <a class="poster-card" href="assets/affiche-missions-telethon.png" target="_blank" rel="noopener noreferrer">
+            <img src="assets/affiche-missions-telethon.png" alt="Affiche : Les trois grandes missions du Téléthon" loading="lazy">
+            <span>03 · Les missions du Téléthon <b aria-hidden="true">↗</b></span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -206,6 +232,39 @@
       </div>
     </section>
 
+    <section class="section video-section" id="videos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-blue">TÉMOIGNAGES & REPORTAGES</p>
+          <h2>Voir les histoires<br><span>derrière la recherche.</span></h2>
+          <p class="section-lead">Deux vidéos de l'AFM-Téléthon pour découvrir les parcours de familles et comprendre concrètement ce que les avancées de la recherche peuvent changer.</p>
+        </div>
+        <div class="video-grid">
+          <article class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=yLnM4FLYeec" target="_blank" rel="noopener noreferrer" aria-label="Regarder Une nouvelle vie grâce au Téléthon sur YouTube">
+              <span class="play-icon" aria-hidden="true">▶</span><span class="video-link-label">Voir le reportage sur YouTube ↗</span>
+            </a>
+            <div class="video-copy">
+              <p class="video-tag">TÉMOIGNAGES · AFM-TÉLÉTHON</p>
+              <h3>Une nouvelle vie grâce au Téléthon</h3>
+              <p>Des familles racontent ce que le diagnostic et l'accès à un traitement ont changé dans leur quotidien.</p>
+            </div>
+          </article>
+          <article class="video-card">
+            <a class="video-link video-link-alt" href="https://youtu.be/m2st-WvVDHQ" target="_blank" rel="noopener noreferrer" aria-label="Regarder les témoignages de chercheurs et de familles sur YouTube">
+              <span class="play-icon" aria-hidden="true">▶</span><span class="video-link-label">Voir les témoignages sur YouTube ↗</span>
+            </a>
+            <div class="video-copy">
+              <p class="video-tag">CHERCHEURS & FAMILLES · 40E TÉLÉTHON</p>
+              <h3>Des témoignages de chercheurs et de familles</h3>
+              <p>Plusieurs parcours illustrent les progrès rendus possibles par des décennies de recherche et les besoins qui restent à couvrir.</p>
+            </div>
+          </article>
+        </div>
+        <p class="video-note">Les vidéos sont hébergées sur YouTube et s'ouvrent dans un nouvel onglet. Elles sont proposées comme ressources externes de sensibilisation.</p>
+      </div>
+    </section>
+
     <section class="section resources-section" id="ressources">
       <div class="container">
         <div class="section-heading centered">
@@ -221,6 +280,34 @@
       </div>
     </section>
 
+    <section class="section transparency-section" id="informations">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-blue">INFORMATIONS</p>
+          <h2>Transparence<br><span>et mentions utiles.</span></h2>
+          <p class="section-lead">Quelques précisions sur la réalisation du site, son fonctionnement et les ressources utilisées.</p>
+        </div>
+        <div class="transparency-grid">
+          <article class="transparency-card ai-card">
+            <span class="transparency-icon" aria-hidden="true">✦</span>
+            <h3>Utilisation de l'intelligence artificielle</h3>
+            <p>Ce site a été conçu et développé avec une assistance importante de <strong>ChatGPT (OpenAI)</strong>, notamment pour la structuration des contenus, la rédaction et la production du code informatique. Les contenus ont été sélectionnés, relus et adaptés dans le cadre du projet étudiant CESI.</p>
+          </article>
+          <article class="transparency-card">
+            <span class="transparency-icon" aria-hidden="true">⌁</span>
+            <h3>Données et fonctionnement</h3>
+            <p>Le site ne propose ni création de compte, ni formulaire de collecte. Le mini-quiz fonctionne directement dans le navigateur : les réponses ne sont pas envoyées à un serveur par ce site. Les liens YouTube et les polices Google Fonts font appel à des services tiers soumis à leurs propres règles de confidentialité.</p>
+          </article>
+          <article class="transparency-card">
+            <span class="transparency-icon" aria-hidden="true">ⓘ</span>
+            <h3>Sources et indépendance</h3>
+            <p>Ce site est un support pédagogique de sensibilisation réalisé dans le cadre d'un projet étudiant à CESI Arras. Il n'est pas le site officiel de l'AFM-Téléthon et ne remplace pas un avis médical. Les informations de référence sont à vérifier auprès des organismes spécialisés cités dans les ressources.</p>
+          </article>
+        </div>
+        <p class="legal-reminder"><strong>Avant toute mise en ligne publique :</strong> compléter les mentions légales avec l'identité du responsable de publication et les coordonnées de l'hébergeur, selon la solution d'hébergement retenue.</p>
+      </div>
+    </section>
+
     <section class="closing-banner">
       <div class="container closing-inner">
         <div><p class="eyebrow eyebrow-yellow">PROJET CITOYEN · CESI ARRAS</p><h2>Faire connaître,<br>c'est déjà sensibiliser.</h2></div>
@@ -231,8 +318,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>ENSEMBLE POUR LE TÉLÉTHON</strong><p>Projet citoyen · CESI Arras · 2026</p></div>
-      <p class="footer-disclaimer">Site de sensibilisation réalisé dans le cadre d'un projet étudiant. Il ne constitue pas un site officiel de l'AFM-Téléthon. Pour les informations de référence, consultez les liens officiels.</p>
+      <div class="footer-brand"><img src="assets/logo-projet-etudiant-cesi.png" alt="Projet étudiant CESI"><div><strong>ENSEMBLE POUR LE TÉLÉTHON</strong><p>Projet citoyen · CESI Arras · 2026</p></div></div>
+      <p class="footer-disclaimer">Site pédagogique réalisé avec l'aide de ChatGPT. Il ne constitue pas un site officiel de l'AFM-Téléthon. <a href="#informations">Transparence, données et mentions utiles</a>.</p>
       <a href="#accueil" class="back-top">Retour en haut ↑</a>
     </div>
   </footer>

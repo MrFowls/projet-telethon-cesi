@@ -231,3 +231,49 @@ button { font: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* Identité visuelle CESI et supports du projet */
+.brand-logo { width: 58px; height: 48px; object-fit: contain; flex: 0 0 auto; }
+.poster-section { background: #f7f9fc; }
+.poster-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: start; }
+.poster-card { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: white; text-decoration: none; box-shadow: 0 10px 28px rgba(18,59,112,.07); transition: transform .2s, box-shadow .2s; }
+.poster-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.poster-card img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; background: #edf2f7; }
+.poster-card > span { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 15px 17px; color: var(--navy); font-size: 13px; font-weight: 800; }
+.poster-card b { color: var(--blue); font-size: 18px; }
+.video-section { background: white; }
+.video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.video-card { overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: white; box-shadow: 0 12px 30px rgba(18,59,112,.07); }
+.video-link { min-height: 190px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 25px; background: linear-gradient(135deg, #123b70, #1768a8); color: white; text-decoration: none; }
+.video-link-alt { background: linear-gradient(135deg, #102d54, #087e91); }
+.video-link:hover .play-icon { transform: scale(1.08); }
+.play-icon { display: grid; place-items: center; width: 58px; height: 58px; padding-left: 4px; border-radius: 50%; background: var(--yellow); color: var(--navy); font-size: 21px; transition: transform .2s; }
+.video-link-label { font-size: 12px; font-weight: 800; letter-spacing: .04em; }
+.video-copy { padding: 22px 24px 24px; }
+.video-tag { margin: 0 0 9px; color: var(--blue); font-size: 10px; font-weight: 900; letter-spacing: .12em; }
+.video-copy h3 { margin: 0 0 9px; color: var(--navy); font-family: Manrope, sans-serif; font-size: 20px; line-height: 1.25; }
+.video-copy p:last-child, .video-note { margin: 0; color: var(--muted); font-size: 13px; }
+.video-note { margin-top: 17px; font-size: 11px; }
+.transparency-section { background: #f4f7fa; }
+.transparency-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.transparency-card { padding: 25px; border: 1px solid var(--line); border-radius: 14px; background: white; }
+.transparency-icon { display: grid; place-items: center; width: 39px; height: 39px; margin-bottom: 15px; border-radius: 11px; background: #fff0b8; color: var(--navy); font-size: 21px; font-weight: 900; }
+.transparency-card h3 { margin: 0 0 10px; color: var(--navy); font-family: Manrope, sans-serif; font-size: 17px; line-height: 1.3; }
+.transparency-card p { margin: 0; color: #59697e; font-size: 12px; line-height: 1.65; }
+.legal-reminder { margin: 20px 0 0; padding: 15px 18px; border-left: 4px solid var(--yellow); border-radius: 5px; background: white; color: #53647a; font-size: 12px; }
+.footer-brand { display: flex; align-items: center; gap: 13px; }
+.footer-brand img { width: 64px; height: 58px; padding: 3px; border-radius: 7px; background: white; object-fit: contain; }
+.footer-disclaimer a { color: var(--yellow); text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .poster-grid, .transparency-grid { grid-template-columns: repeat(2, 1fr); }
+  .poster-card:last-child { grid-column: 1 / -1; width: min(100%, 360px); justify-self: center; }
+}
+@media (max-width: 680px) {
+  .brand-logo { width: 48px; height: 42px; }
+  .poster-grid, .video-grid, .transparency-grid { grid-template-columns: 1fr; }
+  .poster-card:last-child { grid-column: auto; width: 100%; }
+  .video-link { min-height: 155px; }
+  .transparency-card { padding: 21px; }
+  .footer-brand { align-items: flex-start; }
+}
